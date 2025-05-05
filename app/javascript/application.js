@@ -1,3 +1,21 @@
-// Configure your import map in config/importmap.rb. Read more: https://github.com/rails/importmap-rails
-import "@hotwired/turbo-rails"
-import "controllers"
+import "@hotwired/turbo-rails";
+import "controllers";
+import "bootstrap";
+import WOW from 'wow.js';
+import 'owl.carousel';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new WOW().init();
+  const owl = $("#owl-demo");
+  if (owl.length > 0) {
+    owl.owlCarousel({
+      autoplay: true,
+      autoplayTimeout: 3000,
+      nav: true,
+      slideSpeed: 300,
+      paginationSpeed: 400,
+      items: 1,
+      loop: true
+    });
+  }
+});import "bootstrap"
