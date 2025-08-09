@@ -8,4 +8,10 @@
   .fixed-width-btn {
     length: 170px;
   }
-  
+  .hero-section {
+  background-image: image-url('children.jpg'); /* This works in dev */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white; /* Optional: makes text readable if image is dark */
+}

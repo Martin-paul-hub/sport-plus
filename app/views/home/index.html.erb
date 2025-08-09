@@ -4,16 +4,22 @@
   <meta charset="UTF-8">
   <title>Modular Bootstrap Navbar</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/application.css">
+  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
 </head>
 <body>
 
 <!-- Top Grey Navbar -->
 <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e9ecef;">
-  <div class="container">
-    <span class="navbar-text me-auto">
-      Welcome to SmartPlay Pathways | Inspiring Healthy Communities
-    </span>
+  <div class="container d-flex align-items-center justify-content-between">
+    <!-- Logo + Text -->
+    <div class="d-flex align-items-center">
+      <%= image_tag "logo.png", alt: "SmartPlay Pathways Logo", height: "80", class: "me-2" %>
+      <span class="navbar-text">
+        Welcome to SmartPlay Pathways | Inspiring Healthy Communities
+      </span>
+    </div>
+
+    <!-- Social Icons -->
     <div>
       <a href="#" class="text-dark me-3"><i class="bi bi-facebook"></i></a>
       <a href="#" class="text-dark me-3"><i class="bi bi-twitter"></i></a>
@@ -21,6 +27,7 @@
     </div>
   </div>
 </nav>
+
 
 <!-- Main Blue Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -56,7 +63,7 @@
         <a href="#" class="btn btn-outline-primary btn-lg">Our Programs</a>
       </div>
       <div class="col-md-6">
-        <img src="https://via.placeholder.com/600x400" alt="Kids playing soccer" class="img-fluid rounded">
+         <%# <%= image_tag "children.jpg", alt: "SmartPlay Pathways Logo", height: "80", class: "me-2" %> 
       </div>
     </div>
   </div>
